@@ -4,7 +4,7 @@ let
 in
 (caddy.withPlugins {
   inherit plugins;
-  hash = "sha256-OTuH0mMKie6x3uTr1gFxOM6Fe+HG6O1n+FU+C6uPS0U=";
+  hash = "sha256-QzZTkd7g6L7huRcBq+Gs6mu+poW9L30iilbTFpiCHHw=";
 }).overrideAttrs (old: {
   meta = old.meta // {
     skipBuild = isDarwin;
