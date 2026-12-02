@@ -1,10 +1,10 @@
 scope: with scope;
 let
-  plugins = [ "github.com/greenpau/caddy-security@v1.7.0" ];
+  plugins = [ "github.com/greenpau/caddy-security@v1.8.1" ];
 in
 (caddy.withPlugins {
   inherit plugins;
-  hash = "sha256-QzZTkd7g6L7huRcBq+Gs6mu+poW9L30iilbTFpiCHHw=";
+  hash = "sha256-QHdh2irVZNAHvbKRkO5UCv1DbTvyNoxb3xDAacB91D8=";
 }).overrideAttrs (old: {
   meta = old.meta // {
     skipBuild = isDarwin;
