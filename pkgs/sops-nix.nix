@@ -1,12 +1,12 @@
 scope: with scope;
 importPackage {
   inherit pname;
-  version = "0-unstable-2026-12-03";
+  version = "0-unstable-2026-12-05";
   src = fetchFromGitHub {
     owner = "Mic92";
     repo = pname;
-    rev = "3ff784e2712f4eb94d8f4525710008c73e050f2d";
-    hash = "sha256-RQIgMGGJek6BsiLIS4ahsLx2agij1PQExO9lx7Fd76M=";
+    rev = "c60841d57ffe90c58b845298e873b63cca15afdd";
+    hash = "sha256-FvrkC+tXHYwaAMUzBfKDwbQIvxBHfwhRmUEOt8Tr8gc=";
   };
   passthru.updateScript = unstableGitUpdater { hardcodeZeroVersion = true; };
 }
