@@ -35,10 +35,10 @@
     platforms = [];
     source = {
       remotes = ["https://rubygems.org"];
-      sha256 = "1vnm59i71nkf1gji0yrnw5f44ky0vw59qf4dr27bdlh391b3b85y";
+      sha256 = "1z64f52zhzik6n35f31lzmsacnx99nnaa9gks5p51rv7ys7ic0s4";
       type = "gem";
     };
-    version = "3.4.8";
+    version = "3.5.1";
   };
   sorted_set = {
     dependencies = ["rbtree"];
