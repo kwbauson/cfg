@@ -10,10 +10,11 @@ importPackage rec {
   inherit (configuration) config;
   inherit (config.build) package;
   meta.includePackage = true;
+  extend = module: (configuration.extendModules { modules = [ module ]; }).config.build.package;
 
   nixvim-extended = cfgRunner "${pname}.nixvim-extended"
     "--arg file ./nixvim-configuration.nix"
-    ({ file }: (configuration.extendModules { modules = [ file ]; }).config.build.package);
+    ({ file }: extend file);
 
   lib = inputs.nixvim.lib.nixvim.extend (final: prev: with final; {
     mkKeyMaps = mapAttrsToList (
