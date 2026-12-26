@@ -1,12 +1,12 @@
 scope: with scope;
 importPackage (attrs: {
   inherit pname;
-  version = "2.4.0-unstable-2026-12-14";
+  version = "2.5.0-unstable-2026-12-24";
   src = fetchFromGitHub {
     owner = "manic-systems";
     repo = pname;
-    rev = "36ac0cf849fd88c965d03a0a5359c95e222609e3";
-    hash = "sha256-1DxQEE8/Oz1kXK/0/KzMOiic5qoXS31smFMggvhwYUM=";
+    rev = "45aa2149b43dee4f14e149999e6553194c0e20c1";
+    hash = "sha256-seIR4yVCQcCjETPQPBMjF0gS7pNZtLJbB8IgsEXSSMk=";
   };
   package = callPackage "${attrs.src}/nix/package.nix" { };
   passthru.updateScript = unstableGitUpdater { tagPrefix = "v"; };
