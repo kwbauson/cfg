@@ -1,12 +1,12 @@
 scope: with scope;
 importPackage (attrs: {
   inherit pname;
-  version = "0-unstable-2026-12-22";
+  version = "0-unstable-2027-01-01";
   src = fetchFromGitHub {
     owner = "jpetrucciani";
     repo = "nix";
-    rev = "1cd7933f818d3c49be834f2bd18b1fae038ca6e9";
-    hash = "sha256-bX+m4MDwNDDyt/+QYwNHY3b1JWCw2mHeHMEP5+oi0dQ=";
+    rev = "aa1300599ecde373cee4f54a95a89f79ffb37c6d";
+    hash = "sha256-6QXf4LDHUPC2LpaRzNdeE8eF6ewVuaGW/iWQbjvQ3H0=";
   };
   pkgs = (import attrs.src { inherit nixpkgs system; });
   passthru.updateScript = unstableGitUpdater { };
